@@ -1,0 +1,2 @@
+# GameWeb
+Privacy &amp; Service
